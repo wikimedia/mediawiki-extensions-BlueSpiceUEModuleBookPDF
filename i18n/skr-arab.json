@@ -1,0 +1,25 @@
+{
+	"@metadata": {
+		"authors": [
+			"Tauqeerkhansurani"
+		]
+	},
+	"bs-uemodulebookpdf-extension-description": "BlueSpice کوں مضموناں دے درجہ بند مجموعے Adobe&reg; Portable Document Format (PDF) وچ برآمد کرݨ ݙیندی ہے۔",
+	"bs-uemodulebookpdf-pref-bookexporttoc": "مواد دی فہرست (PDF)",
+	"bs-uemodulebookpdf-bookexporttoc-only-articles": "صرف مضمون عنوان (درجے نال انڈینٹ)",
+	"bs-uemodulebookpdf-bookexporttoc-article-tocs": "مضمون مواد فہرستاں شامل کرو (مضمون عنواناں دا انڈینٹ کائنی)",
+	"bs-uemodulebookpdf-overview-title": "Bookshelf کیتے Adobe&reg; Portable Document Format (PDF)",
+	"bs-uemodulebookpdf-overview-description": "کتاب کوں Adobe PDF وچ برآمد کریندی ہے۔",
+	"bs-uemodulebookpdf-overview-bodycontent": "ایہ ماڈیول Bookshelf ایکسٹینشن ݙیندی ہے تے PDF وچ برآمد ݙیندی ہے۔",
+	"bs-uemodulebookpdf-btn-export": "Portable Document Format (PDF)",
+	"bs-uemodulebookpdf-template": "سانچہ (PDF)",
+	"bs-uemodulebookpdf-bookshelfimage": "Bookshelf تصویر",
+	"action-uemodulebookpdf-export": "کتاب دے حصے وانگوں صفحہ PDF وچ برآمد کرو",
+	"right-uemodulebookpdf-export": "کتاب دے حصے دے طور تے صفحہ پی ڈی ایف وچ برآمد کرو",
+	"bs-uemodulebookpdf-table-of-contents-heading": "مواد دی فہرست",
+	"bs-uemodulebookpdf-pref-bookexporttoc-help": "صرف مضمون عنوان: PDF دی مواد فہرست وچ صرف مضمون عنوان ݙکھیندی ہے۔\nمضمون مواد فہرستاں شامل کرو: PDF دی مواد فہرست وچ ہر مضمون کیتے مواد دی فہرست ݙکھیندی ہے۔",
+	"bs-uemodulebookpdf-export-dialog-label-module-name": "PDF کتاب",
+	"bs-uemodulebookpdf-export-dialog-label-select-template": "خاکہ",
+	"bs-uemodulebookpdf-books-overview-page-book-action-export-book-text": "برآمد کرو",
+	"bs-uemodulebookpdf-books-overview-page-book-action-export-book-title": "کتاب $1 برآمد کرو"
+}
